@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Ayush Kumar Ranjan</title>
+<meta name="claude:search" content="Personal portfolio website of Ayush Kumar Ranjan, a student from Bihar. A blue one-page profile with 3D glass cards, floating effects and soft lighting, with photo, about, skills, certificates, education, photos and contact details with copy buttons.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Portfolio of Ayush Kumar Ranjan, Bihar: skills, certificates, education and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: navy hero with portrait, then label-left / content-right sections */
+:root{--bg:#f6f8fb;--card:#fff;--fg:#132033;--muted:#55647a;--line:#dce3ec;--accent:#1d5fd1;--hero:#0f213d;--heroFg:#f5f8fc;--heroMuted:#b6c4da;--gold:#f0b341;
+--head:'Sora','Segoe UI',sans-serif;--body:'Source Sans 3',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c121d;--card:#141d2c;--fg:#e7edf6;--muted:#9ba9bf;--line:#26334a;--accent:#7aabff;--hero:#152642;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c121d;--card:#141d2c;--fg:#e7edf6;--muted:#9ba9bf;--line:#26334a;--accent:#7aabff;--hero:#152642;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--body)}
+.wrap{max-width:1060px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--head);line-height:1.2;text-wrap:balance}
+a{color:inherit}ul{list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:11}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding-block:14px}
+nav b{font:700 1rem var(--head)}
+nav div{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{background:radial-gradient(circle at 85% 30%,rgba(74,134,232,.38),transparent 55%),var(--hero);color:var(--heroFg)}
+.badge{display:inline-block;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:.92rem;font-weight:600;margin-bottom:18px}
+.badge::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#4ade80;margin-right:8px}
+@keyframes rise{from{transform:translateY(14px)}to{transform:none}}
+.hero .wrap>*{animation:rise .7s ease-out}
+.certs li,.tags li,.gallery img{transition:transform .2s,border-color .2s,box-shadow .2s}
+.certs li:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 24px rgba(15,33,61,.12)}
+.tags li:hover{border-color:var(--accent)}
+.gallery img:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,33,61,.22)}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.filter button{font:600 .95rem var(--body);padding:6px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--card)}
+nav a.on{color:var(--accent)}
+.top{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:var(--card);font-size:1.2rem;cursor:pointer;z-index:9}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:center;padding-block:72px}
+h1{font-size:clamp(2.2rem,5.5vw,3.5rem);letter-spacing:-.02em}
+.role{color:var(--gold);font-weight:600;font-size:1.15rem;margin-top:12px}
+.lead{color:var(--heroMuted);max-width:54ch;margin-top:16px;font-size:1.12rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;font:600 .98rem var(--body);padding:10px 22px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.hero .btn{background:transparent;color:var(--heroFg);border-color:var(--heroMuted)}
+.hero .btn.fill{background:var(--gold);border-color:var(--gold);color:#14213d}
+.hero img{width:100%;max-width:300px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:6px solid rgba(255,255,255,.12);justify-self:center;display:block}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-bottom:1px solid var(--line)}
+.facts-bg{background:var(--card);border-bottom:1px solid var(--line)}
+.facts{border:0}
+.facts li{padding-block:22px}
+.facts strong{display:block;font:700 1.5rem var(--head);color:var(--accent);font-variant-numeric:tabular-nums}
+.facts span{color:var(--muted);font-size:.93rem;line-height:1.35;display:block}
+section{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding-block:56px;border-bottom:1px solid var(--line);scroll-margin-top:60px}
+h2{font-size:1.4rem}
+.about{font-size:1.18rem;max-width:62ch}
+.about p+p{margin-top:14px;color:var(--muted)}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.groups>div{min-width:0}
+h3{font-size:1.02rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tags li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:5px 12px}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.certs li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.certs p{color:var(--muted);font-size:.95rem;margin-top:6px}
+.certs em{display:inline-block;font-style:normal;font-weight:600;color:var(--accent);margin-top:8px;font-size:.95rem}
+.certs li:first-child{grid-column:1/-1;border-color:var(--accent)}
+.time{border-left:2px solid var(--line)}
+.time li{position:relative;padding:0 0 24px 24px}
+.time li:last-child{padding-bottom:0}
+.time li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.time span{display:block;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block;min-width:0}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 20px}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding-block:14px;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row>div{min-width:0;overflow-wrap:anywhere;font-weight:600}
+.row small{display:block;color:var(--muted);font-weight:400;font-size:.9rem}
+.row .btn{padding:5px 16px;font-size:.9rem;background:var(--bg)}
+footer{padding-block:28px 44px;color:var(--muted);font-size:.92rem}
+@media(max-width:760px){
+.hero .wrap{grid-template-columns:1fr;gap:32px;padding-block:40px}
+.hero img{order:-1;max-width:220px;justify-self:start}
+.facts{grid-template-columns:1fr 1fr;column-gap:16px}
+section{grid-template-columns:1fr;gap:20px;padding-block:40px}
+.groups,.certs{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+/* 3D glass layer */
+:root{--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.85);--shade:0 2px 4px rgba(20,45,90,.06),0 18px 40px -14px rgba(20,45,90,.28);--lift:0 4px 8px rgba(20,45,90,.08),0 34px 60px -18px rgba(29,95,209,.42);--orb1:rgba(64,132,255,.34);--orb2:rgba(150,100,255,.24);--orb3:rgba(240,179,65,.26);--glare:rgba(255,255,255,.55);--bg:#eaf0fa}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#090f1b;--glass:rgba(34,48,76,.46);--edge:rgba(255,255,255,.13);--shade:0 2px 4px rgba(0,0,0,.3),0 20px 44px -14px rgba(0,0,0,.65);--lift:0 4px 10px rgba(0,0,0,.35),0 34px 64px -18px rgba(74,134,232,.55);--orb1:rgba(52,112,235,.36);--orb2:rgba(125,78,230,.28);--orb3:rgba(214,148,40,.16);--glare:rgba(160,195,255,.2)}}
+:root[data-theme="dark"]{--bg:#090f1b;--glass:rgba(34,48,76,.46);--edge:rgba(255,255,255,.13);--shade:0 2px 4px rgba(0,0,0,.3),0 20px 44px -14px rgba(0,0,0,.65);--lift:0 4px 10px rgba(0,0,0,.35),0 34px 64px -18px rgba(74,134,232,.55);--orb1:rgba(52,112,235,.36);--orb2:rgba(125,78,230,.28);--orb3:rgba(214,148,40,.16);--glare:rgba(160,195,255,.2)}
+
+.orbs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.orbs i{position:absolute;width:62vmax;height:62vmax;border-radius:50%;animation:drift 18s ease-in-out infinite alternate}
+.orbs i:nth-child(1){background:radial-gradient(closest-side,var(--orb1),transparent);left:-22vmax;top:8vh}
+.orbs i:nth-child(2){background:radial-gradient(closest-side,var(--orb2),transparent);right:-24vmax;top:34vh;animation-delay:-6s}
+.orbs i:nth-child(3){background:radial-gradient(closest-side,var(--orb3),transparent);left:14vw;bottom:-34vmax;animation-delay:-11s}
+@keyframes drift{to{transform:translate(8vmax,-6vmax) scale(1.12)}}
+@keyframes float{50%{translate:0 -10px}}
+
+header{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.6);backdrop-filter:blur(18px) saturate(1.6);border-bottom:1px solid var(--edge);box-shadow:0 8px 24px -16px rgba(10,25,55,.5)}
+body::before{background:var(--bg)}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 28%,rgba(96,160,255,.55),transparent 46%),radial-gradient(circle at 8% 92%,rgba(147,96,255,.42),transparent 45%),radial-gradient(circle at 48% -10%,rgba(56,189,248,.26),transparent 42%),var(--hero)}
+.badge,.hero .btn{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px -10px rgba(0,0,0,.5)}
+.hero .btn.fill{background:linear-gradient(135deg,#ffd57a,var(--gold));box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 28px -10px rgba(240,179,65,.7)}
+.btn{border-radius:999px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px)}
+h1{text-shadow:0 8px 28px rgba(0,0,0,.35)}
+.portrait{justify-self:center;width:100%;max-width:300px;perspective:900px;animation:rise .7s ease-out,float 6s ease-in-out .7s infinite!important}
+.frame{position:relative;padding:12px;border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.34);box-shadow:0 40px 70px -24px rgba(0,0,0,.65),0 0 60px -10px rgba(96,160,255,.55),inset 0 1px 0 rgba(255,255,255,.4)}
+.hero .frame img{max-width:100%;border:0;border-radius:18px}
+
+.facts-bg{background:none;border:0}
+.facts{background:none;gap:16px;padding-block:28px 4px}
+.facts li{padding:20px;animation:float 7s ease-in-out infinite}
+.facts li:nth-child(2){animation-delay:-1.7s}.facts li:nth-child(3){animation-delay:-3.4s}.facts li:nth-child(4){animation-delay:-5.1s}
+
+.facts li,.about,.groups>div,.certs li,.time li,.contact,.gallery figure{position:relative;background:linear-gradient(150deg,var(--glass),transparent 180%),var(--glass);border:1px solid var(--edge);border-radius:20px;box-shadow:var(--shade),inset 0 1px 0 var(--edge);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5)}
+section{border:0}
+.about{padding:26px 28px}
+.groups>div{padding:22px}
+.certs{gap:18px}
+.certs li{padding:22px}
+.certs li:first-child{border-color:var(--accent)}
+.certs li:hover{box-shadow:var(--lift),inset 0 1px 0 var(--edge)}
+.tags li,.filter button,.row .btn{background:var(--glass);border-color:var(--edge);border-radius:999px;box-shadow:0 6px 14px -8px rgba(20,45,90,.45),inset 0 1px 0 var(--edge)}
+.tags li{transition:transform .2s,border-color .2s}
+.tags li:hover{transform:translateY(-3px);border-color:var(--accent)}
+.filter button[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}
+.time{border:0;display:grid;gap:14px}
+.time li,.time li:last-child{padding:16px 20px 16px 46px}
+.time li::before{left:20px;top:22px;background:var(--accent);box-shadow:0 0 0 4px var(--orb1),0 0 14px var(--accent)}
+.contact{padding:4px 24px}
+.gallery{gap:20px}
+.gallery figure{padding:10px}
+.gallery img{border-radius:13px}
+.gallery img:hover{transform:none;box-shadow:none}
+.top{box-shadow:var(--lift);border:1px solid var(--edge)}
+
+/* 3D tilt with a light that follows the pointer */
+.tilt{transition:transform .25s ease-out,box-shadow .25s,border-color .2s}
+.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),var(--glare),transparent 65%)}
+.tilt.lit{transform:perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-6px);box-shadow:var(--lift),inset 0 1px 0 var(--edge)}
+.tilt.lit::after{opacity:1}
+
+@media(max-width:760px){.portrait{order:-1;max-width:240px;justify-self:start}.facts{gap:12px}.facts li{padding:16px}.about{padding:20px}}
+@media(prefers-reduced-motion:reduce){.tilt.lit{transform:none}}
+</style>
+</head>
+<body>
+
+<div class="orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+<header><nav class="wrap"><b>Ayush Kumar Ranjan</b><div>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></div></nav></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Ayush Kumar Ranjan</h1>
+    <p class="role">Data Entry · AI Basics · Digital Productivity</p>
+    <p class="lead">Mathematics student from Chapra, Bihar, with certified training in computer skills. Looking for an internship or entry-level role in IT support, data entry or office work.</p>
+    <div class="cta"><a class="btn fill" href="#contact">Contact me</a><a class="btn" href="#certificates">View certificates</a></div>
+  </div>
+  <div class="portrait"><div class="frame tilt"><img src="photo-main.jpg" alt="Portrait of Ayush Kumar Ranjan"></div></div>
+</div></div>
+
+<div class="facts-bg"><ul class="wrap facts">
+  <li><strong>96%</strong><span>Artificial Intelligence certificate</span></li>
+  <li><strong>Grade A</strong><span>Data Entry Operator</span></li>
+  <li><strong>7</strong><span>Certificates earned</span></li>
+  <li><strong>30 hrs</strong><span>Professional AI training completed</span></li>
+</ul></div>
+
+<div class="wrap">
+<section id="about"><h2>About me</h2>
+  <div class="about">
+    <p>I am a student from Bihar with an interest in Artificial Intelligence, computer applications, digital productivity and data entry.</p>
+    <p>I have also been a Top 1 player in Garena Free Fire India.</p>
+  </div>
+</section>
+
+<section id="photos"><h2>Photos</h2>
+  <div class="gallery">
+    <figure class="tilt"><img src="photo-2.jpg" alt="Ayush in a blue striped shirt at sunset"></figure>
+    <figure class="tilt"><img src="photo-3.jpg" alt="Ayush in an orange shirt under green trees"></figure>
+    <figure class="tilt"><img src="photo-4.jpg" alt="Photo in a light pink wedding outfit"></figure>
+    <figure class="tilt"><img src="photo-5.jpg" alt="Mirror photo at a gym in a blue vest"></figure>
+  </div>
+</section>
+
+<section id="skills"><h2>Skills</h2>
+  <div class="groups">
+    <div><h3>Technical</h3><ul class="tags"><li>Data entry</li><li>Computer applications</li><li>Digital productivity</li><li>Artificial Intelligence basics</li></ul></div>
+    <div><h3>Workplace</h3><ul class="tags"><li>Communication</li><li>Time management</li><li>Teamwork (Bharat Scouts and Guides)</li></ul></div>
+  </div>
+</section>
+
+<section id="education"><h2>Education</h2>
+  <ul class="time">
+    <li><h3>Class 12, Mathematics (pursuing)</h3><span>Rabri Devi High School, Garkha, Chapra</span></li>
+    <li><h3>Class 10, 2025 (BSEB)</h3><span>Bishweshwar Seminary, Chapra, Saran</span></li>
+    <li><h3>Classes 7–8</h3><span>Bihar Government School</span></li>
+    <li><h3>PG to Class 6</h3><span>Stepping Stone Intermediate College, Gobind Nagar, Kanpur</span></li>
+  </ul>
+</section>
+
+<section id="certificates"><h2>Certificates</h2>
+  <div>
+  <div class="filter" role="group" aria-label="Filter certificates"><button type="button" data-f="all" aria-pressed="true">All (7)</button><button type="button" data-f="tech" aria-pressed="false">Computer and AI (5)</button><button type="button" data-f="other" aria-pressed="false">Other activities (2)</button></div>
+  <ul class="certs">
+    <li><h3>DEEP Certificate in Artificial Intelligence</h3><p>30-hour course · October 2026</p><em>Score: 96%</em></li>
+    <li><h3>Data Entry Operator</h3><p>EduBridge with Nirmaan · December 2025</p><em>Grade A</em></li>
+    <li><h3>Data Entry Operator Course</h3><p>Infosys Limited</p></li>
+    <li><h3>IT, Language and Soft Skills</h3><p>Kushal Yuva Program, Bihar Skill Development Mission</p></li>
+    <li><h3>Digital Productivity</h3><p>NIIT Foundation / Yuvaah · November 2024</p></li>
+    <li data-c="other"><h3>IMUN Online Conference 74.0</h3><p>Certificate of Excellence / Participation</p></li>
+    <li data-c="other"><h3>Ahilyapex 2024 Stamp Exhibition</h3><p>Department of Posts, Saran Division · September 2024</p><em>Excellent grade</em></li>
+  </ul>
+  </div>
+</section>
+
+<section id="contact"><h2>Contact</h2>
+  <div class="contact">
+    <div class="row"><div><small>Email</small><span>ayushkumarsingh542009@gmail.com</span></div><button class="btn" data-copy="ayushkumarsingh542009@gmail.com">Copy</button></div>
+    <div class="row"><div><small>Phone</small><span>+91 92343 01962</span></div><button class="btn" data-copy="+919234301962">Copy</button></div>
+    <div class="row"><div><small>Instagram</small><span>@ayushkumarsingh9698</span></div><a class="btn" href="https://instagram.com/ayushkumarsingh9698" target="_blank" rel="noopener">Open</a></div>
+    <div class="row"><div><small>Instagram (second)</small><span>@ayushsingh_rajput_official</span></div><a class="btn" href="https://instagram.com/ayushsingh_rajput_official" target="_blank" rel="noopener">Open</a></div>
+  </div>
+</section>
+</div>
+</main>
+<footer class="wrap">© 2026 Ayush Kumar Ranjan · Bihar, India</footer>
+<button type="button" class="top" aria-label="Back to top" hidden>↑</button>
+<script>
+var fb=document.querySelectorAll('[data-f]');
+fb.forEach(function(b){b.addEventListener('click',function(){
+  fb.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  document.querySelectorAll('.certs li').forEach(function(li){li.hidden=b.dataset.f!=='all'&&(li.dataset.c||'tech')!==b.dataset.f});
+})});
+var top_=document.querySelector('.top'),links=document.querySelectorAll('nav a');
+top_.addEventListener('click',function(){window.scrollTo({top:0})});
+function onScroll(){
+  top_.hidden=window.scrollY<500;
+  links.forEach(function(a){var r=document.querySelector(a.getAttribute('href')).getBoundingClientRect();a.classList.toggle('on',r.top<=120&&r.bottom>120)});
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.querySelectorAll('[data-copy]').forEach(function(b){
+  b.addEventListener('click',function(){
+    function fail(){var r=document.createRange();r.selectNodeContents(b.previousElementSibling.querySelector('span'));var g=getSelection();g.removeAllRanges();g.addRange(r);b.textContent='Selected'}
+    try{navigator.clipboard.writeText(b.dataset.copy).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)},fail)}catch(e){fail()}
+  });
+});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.querySelectorAll('.certs li,.groups>div,.gallery figure,.frame,.time li').forEach(function(el){
+    el.classList.add('tilt');
+    function off(){el.classList.remove('lit')}
+    el.addEventListener('pointermove',function(e){
+      var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height,k=r.width>450?4:9;
+      el.style.setProperty('--rx',((.5-y)*k).toFixed(2)+'deg');el.style.setProperty('--ry',((x-.5)*k).toFixed(2)+'deg');
+      el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%');el.classList.add('lit');
+    });
+    el.addEventListener('pointerleave',off);el.addEventListener('pointercancel',off);
+    el.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')off()});
+  });
+}
+</script>
+
+</body>
+</html>
